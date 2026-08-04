@@ -30,10 +30,10 @@ role: Full Stack Developer
 education:
   - degree: MCA
     college: Pimpri Chinchwad University
-    cgpa: 8.3
+    cgpa: 8.39
   - degree: BCS
     college: K. J. Somaiya College
-    cgpa: 8.9
+    cgpa: 8.29
 focus: Building real-world, user-friendly web applications
 goal: Become a skilled Software Developer
 location: Pune, India
