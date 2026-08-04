@@ -94,15 +94,21 @@ location: Pune, India
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=snehalturkane&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=snehalturkane&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=snehalturkane&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=8A2BE2&text_color=c9d1d9&count_private=true" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=snehalturkane&theme=radical&hide_border=true&background=0D1117&ring=00F7FF&fire=8A2BE2&currStreakLabel=00F7FF" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehalturkane&layout=compact&theme=tokyonight&hide_border=true" width="60%"/>
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehalturkane&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=c9d1d9" width="48%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=snehalturkane&theme=radical&no-frame=true&no-bg=true&row=1&column=4&margin-w=8" width="48%"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=snehalturkane&theme=react-dark&bg_color=0D1117&color=00F7FF&line=8A2BE2&point=ffffff&hide_border=true" width="97%"/>
 
 </div>
 
 <br/>
-
 ## 🏆 Strengths
 
 <div align="center">
